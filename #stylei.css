@@ -1,0 +1,22 @@
+*{
+    box-sizing: border-box;
+}
+body{font-size: 3rem;}
+.grid-iteam{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 4px;
+    transition: transform 0.3s ease-in-out;
+    background-size: cover;
+    background-position: center center;
+    background-repeat: no-repeat;
+    background-color: #333;
+    box-shadow: 1px 1px 3px 0 #0009;
+}
+.grid-iteam:hover{transform:scale(1.02);}
+.grid-container{
+    display:grid;
+    gap: 20px;
+    padding: 20px;
+}

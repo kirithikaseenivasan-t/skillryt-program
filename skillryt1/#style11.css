@@ -1,0 +1,20 @@
+*{
+    box-sizing: border-box;
+    padding: 0;
+    margin: 0;
+    /* font-family: "Pinyon Script", cursive; */
+}
+.container{
+    display: flex;
+    justify-content: space-between;
+}
+.nav-container{
+    padding: 20px;
+    display: flex;
+}
+.nav-list{
+    padding: 10px;
+    display: flex;
+    list-style-type: none;
+    justify-content: space-between;
+}
